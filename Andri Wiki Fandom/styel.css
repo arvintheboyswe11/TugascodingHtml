@@ -1,0 +1,194 @@
+
+:root {
+    --color-dark: #121212; 
+    --color-accent-neon: #ffef00; 
+    --color-text-light: #e0e0e0;
+}
+
+body {
+    background-color: var(--color-dark);
+    color: var(--color-text-light);
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+
+#main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: rgba(0, 0, 0, 0.5);
+    border-bottom: 2px solid var(--color-accent-neon); 
+}
+
+.logo {
+    font-size: 1.8em;
+    font-weight: bold;
+    color: var(--color-accent-neon);
+    text-shadow: 0 0 10px var(--color-accent-neon); 
+}
+
+nav a {
+    color: var(--color-text-light);
+    text-decoration: none;
+    margin-left: 25px;
+    transition: color 0.3s, text-shadow 0.3s;
+}
+
+nav a:hover {
+    color: var(--color-accent-neon);
+    text-shadow: 0 0 8px var(--color-accent-neon);
+}
+
+
+.hero {
+    height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+   
+    background-size: cover;
+    background-position: center;
+    padding: 0 20px;
+}
+
+.hero h1 {
+    font-size: 4em;
+    color: var(--color-accent-neon);
+    text-shadow: 0 0 20px var(--color-accent-neon), 0 0 40px rgba(255, 239, 0, 0.5);
+    margin-bottom: 0.5em;
+}
+  
+
+.cta-button {
+    background-color: transparent;
+    color: var(--color-accent-neon);
+    border: 2px solid var(--color-accent-neon);
+    padding: 12px 30px;
+    font-size: 1.2em;
+    cursor: pointer;
+    transition: background-color 0.3s, box-shadow 0.3s;
+    box-shadow: 0 0 15px rgba(255, 239, 0, 0.5);
+}
+
+.cta-button:hover {
+    background-color: var(--color-accent-neon);
+    color: var(--color-dark);
+    box-shadow: 0 0 20px var(--color-accent-neon);
+}
+
+
+.content-section {
+    padding: 80px 50px;
+    text-align: center;
+}
+
+.content-section h2 {
+    font-size: 2.5em;
+    color: var(--color-accent-neon);
+    border-bottom: 2px solid var(--color-accent-neon);
+    display: inline-block;
+    padding-bottom: 10px;
+    margin-bottom: 30px;
+}
+
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #0d0d0d;
+    border-top: 1px dashed var(--color-accent-neon);
+    font-size: 0.9em;
+}
+
+.character-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    margin-top: 50px;
+    padding: 0 50px;
+}
+
+.character-card {
+    background-color: #1c1c1c; 
+    padding: 25px;
+    border: 1px solid rgba(255, 239, 0, 0.2);
+    border-radius: 8px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+
+.character-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--color-accent-neon);
+    box-shadow: 0 0 20px rgba(255, 239, 0, 0.6); 
+}
+
+.char-name {
+    color: var(--color-accent-neon);
+    font-size: 1.5em;
+    margin-top: 0;
+    text-transform: uppercase;
+    border-bottom: 1px dashed var(--color-accent-neon);
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+.char-role {
+    font-style: italic;
+    color: #a0a0a0;
+    margin-bottom: 15px;
+}
+
+.char-lore {
+    margin-bottom: 20px;
+    font-size: 0.95em;
+    text-align: left;
+}
+
+.char-status {
+    display: block;
+    font-weight: bold;
+    color: #ff4545; 
+    text-shadow: 0 0 5px #ff4545;
+    font-size: 0.85em;
+}
+
+
+.uzi .char-status {
+    color: #9900ff; 
+    text-shadow: 0 0 5px #9900ff;
+}
+
+
+.n .char-status {
+    color: #00ff66;
+    text-shadow: 0 0 5px #00ff66;
+}
+body {
+    background-color: #0A0A0A; 
+    background-image: radial-gradient(
+        circle at center, 
+        rgba(255, 215, 0, 0.05) 0%, 
+        rgba(255, 215, 0, 0.005) 30%, 
+        #0A0A0A 60% 
+    );
+    color: var(--color-text-light);
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+:root {
+    --color-dark: #0A0A0A; 
+    --color-accent-neon: #FFEF00; 
+    --color-solver-neon: #9900FF; 
+    --color-text-light: #e0e0e0;
+}
